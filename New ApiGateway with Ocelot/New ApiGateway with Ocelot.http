@@ -1,0 +1,6 @@
+@New_ApiGateway_with_Ocelot_HostAddress = http://localhost:5213
+
+GET {{New_ApiGateway_with_Ocelot_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
