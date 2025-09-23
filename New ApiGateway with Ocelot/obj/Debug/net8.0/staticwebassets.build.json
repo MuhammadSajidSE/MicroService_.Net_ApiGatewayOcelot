@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "XPzt3gyzvDzRuVMh4kPuX7Kly+VNJUJPwi9ChjNUqwY=",
+  "Source": "New ApiGateway with Ocelot",
+  "BasePath": "_content/New ApiGateway with Ocelot",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

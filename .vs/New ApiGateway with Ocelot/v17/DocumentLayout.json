@@ -1,7 +1,24 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|e:\\university\\semester 7\\nis\\cep\\newmicroserviceecommerce\\dot net core web api\\new apigateway with ocelot\\new apigateway with ocelot\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|solutionrelative:new apigateway with ocelot\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|e:\\university\\semester 7\\nis\\cep\\newmicroserviceecommerce\\dot net core web api\\new apigateway with ocelot\\new apigateway with ocelot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|solutionrelative:new apigateway with ocelot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|e:\\university\\semester 7\\nis\\cep\\newmicroserviceecommerce\\dot net core web api\\new apigateway with ocelot\\new apigateway with ocelot\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|solutionrelative:new apigateway with ocelot\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|e:\\university\\semester 7\\nis\\cep\\newmicroserviceecommerce\\dot net core web api\\new apigateway with ocelot\\new apigateway with ocelot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20C7D6D9-BF3D-492A-8B3F-C8E85AFF3438}|New ApiGateway with Ocelot\\New ApiGateway with Ocelot.csproj|solutionrelative:new apigateway with ocelot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +26,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "New ApiGateway with Ocelot\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\Properties\\launchSettings.json",
+              "RelativeToolTip": "New ApiGateway with Ocelot\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-14T08:33:33.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\appsettings.json",
+              "RelativeDocumentMoniker": "New ApiGateway with Ocelot\\appsettings.json",
+              "ToolTip": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\appsettings.json",
+              "RelativeToolTip": "New ApiGateway with Ocelot\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-14T08:33:26.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\Program.cs",
+              "RelativeDocumentMoniker": "New ApiGateway with Ocelot\\Program.cs",
+              "ToolTip": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\Program.cs",
+              "RelativeToolTip": "New ApiGateway with Ocelot\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T08:18:43.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\ocelot.json",
+              "RelativeDocumentMoniker": "New ApiGateway with Ocelot\\ocelot.json",
+              "ToolTip": "E:\\University\\Semester 7\\NIS\\CEP\\NewMicroserviceEcommerce\\Dot Net Core Web API\\New ApiGateway with Ocelot\\New ApiGateway with Ocelot\\ocelot.json",
+              "RelativeToolTip": "New ApiGateway with Ocelot\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-14T08:16:42.383Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\New ApiGateway with Ocelot.props" />
+</Project>

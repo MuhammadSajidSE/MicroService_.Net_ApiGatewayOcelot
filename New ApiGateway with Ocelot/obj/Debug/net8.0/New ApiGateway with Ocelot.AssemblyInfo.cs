@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("New ApiGateway with Ocelot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ecf9bc631653da1e847b984ad53cb375688d2bb1")]
 [assembly: System.Reflection.AssemblyProductAttribute("New ApiGateway with Ocelot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("New ApiGateway with Ocelot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

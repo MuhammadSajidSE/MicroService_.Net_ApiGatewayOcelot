@@ -1,0 +1,48 @@
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\appsettings.Development.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\appsettings.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\ocelot.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\New ApiGateway with Ocelot.staticwebassets.endpoints.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\New ApiGateway with Ocelot.exe
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\New ApiGateway with Ocelot.deps.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\New ApiGateway with Ocelot.runtimeconfig.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\New ApiGateway with Ocelot.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\New ApiGateway with Ocelot.pdb
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\FluentValidation.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\IPAddressRange.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Microsoft.Extensions.DiagnosticAdapter.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Ocelot.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.csproj.AssemblyReference.cache
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.GeneratedMSBuildEditorConfig.editorconfig
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.AssemblyInfoInputs.cache
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.AssemblyInfo.cs
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.csproj.CoreCompileInputs.cache
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.MvcApplicationPartsAssemblyInfo.cs
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.MvcApplicationPartsAssemblyInfo.cache
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.sourcelink.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\scopedcss\bundle\New ApiGateway with Ocelot.styles.css
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets.build.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets.development.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets\msbuild.New ApiGateway with Ocelot.Microsoft.AspNetCore.StaticWebAssets.props
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets\msbuild.New ApiGateway with Ocelot.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets\msbuild.build.New ApiGateway with Ocelot.props
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.New ApiGateway with Ocelot.props
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.New ApiGateway with Ocelot.props
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets.pack.json
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiG.A9946EBE.Up2Date
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\refint\New ApiGateway with Ocelot.dll
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.pdb
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\New ApiGateway with Ocelot.genruntimeconfig.cache
+E:\University\Semester 7\NIS\CEP\NewMicroserviceEcommerce\Dot Net Core Web API\New ApiGateway with Ocelot\New ApiGateway with Ocelot\obj\Debug\net8.0\ref\New ApiGateway with Ocelot.dll
